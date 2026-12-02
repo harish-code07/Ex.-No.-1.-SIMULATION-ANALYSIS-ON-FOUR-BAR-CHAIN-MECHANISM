@@ -20,12 +20,13 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
-###1.Link 1=80mm
-###2.Link 2=40mm
-###3.Link 3=80mm
-###4.Link 4=80mm
-###5.θ2=72°
-
+```
+1.Link 1=80mm
+2.Link 2=40mm
+3.Link 3=80mm
+4.Link 4=80mm
+5.θ2=72°
+```
 
 ## Output:
 <img width="1920" height="1080" alt="Screenshot (157)" src="https://github.com/user-attachments/assets/53c1e581-4be3-40ed-aa0e-e9044942bafc" />
